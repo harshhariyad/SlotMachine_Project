@@ -200,7 +200,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 20353031}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &20353031
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -770,6 +782,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
   m_PrefabInstance: {fileID: 444012992}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &444012995 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1252,7 +1275,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 783863253}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &783863253
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1291,6 +1326,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 783863250}
   m_CullTransparentMesh: 1
+--- !u!114 &901296708 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1 &964361039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1735,7 +1781,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1245238180}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1245238180
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1968,7 +2026,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1371830258}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1371830258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2089,7 +2159,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1391114731}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1391114731
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2305,6 +2387,86 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1475657591}
   m_CullTransparentMesh: 1
+--- !u!1 &1525077117
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1525077119}
+  - component: {fileID: 1525077118}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1525077118
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525077117}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5cd34e395372c401a94f25bf7294548d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SlotMachine
+  symbols:
+  - symbolName: Cherry
+    sprite: {fileID: -5620835742497143143, guid: 42ad18ea7e0b5458a8e65f30fc9d48e5, type: 3}
+    payoutMultiplier: 2
+    spwanWeight: 40
+  - symbolName: Bell
+    sprite: {fileID: -2391669244243282240, guid: 3e9f8a4791aac46f1b570c00779a9228, type: 3}
+    payoutMultiplier: 5
+    spwanWeight: 30
+  - symbolName: Bar
+    sprite: {fileID: -4945717182177459964, guid: a50db856e962c49b9831aebb6b2dbc46, type: 3}
+    payoutMultiplier: 10
+    spwanWeight: 20
+  - symbolName: 7
+    sprite: {fileID: 2193077994593488821, guid: 3339d72cfb70c4ff9b8d165681c89645, type: 3}
+    payoutMultiplier: 25
+    spwanWeight: 10
+  reels:
+  - {fileID: 8369560064251395180}
+  - {fileID: 901296708}
+  - {fileID: 444012995}
+  credits: 1000
+  betAmounts: 0a0000003200000064000000
+  creditsText: {fileID: 397567190}
+  betText: {fileID: 1699704847}
+  statusText: {fileID: 1755677462}
+  spinButton: {fileID: 1391114730}
+  leverButton: {fileID: 1245238179}
+  betMinusButton: {fileID: 1893686081}
+  betPlusButton: {fileID: 20353030}
+  leverImage: {fileID: 1311283960}
+  leverUpSprite: {fileID: 1864720231984191186, guid: 1fca1348e0e3c4bd18920f25fdf48734, type: 3}
+  leverDownSprite: {fileID: 5725053632269954588, guid: 93368ac0360234dc28972c583e2d4331, type: 3}
+  winAnimator: {fileID: 1755677461}
+  payTablePopup: {fileID: 1619141454}
+  refillPopup: {fileID: 964361039}
+--- !u!4 &1525077119
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1525077117}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 395.6629, y: 213.3765, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1543270434
 GameObject:
   m_ObjectHideFlags: 0
@@ -2914,7 +3076,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1872626280}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1872626280
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3034,7 +3208,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 1893686082}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &1893686082
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3418,7 +3604,19 @@ MonoBehaviour:
   m_TargetGraphic: {fileID: 2014082258}
   m_OnClick:
     m_PersistentCalls:
-      m_Calls: []
+      m_Calls:
+      - m_Target: {fileID: 0}
+        m_TargetAssemblyTypeName: 
+        m_MethodName: 
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: 
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!114 &2014082258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3585,6 +3783,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Reel1
       objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: slots.Array.size
+      value: 5
+      objectReference: {fileID: 0}
     - target: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -3675,6 +3877,17 @@ RectTransform:
   m_CorrespondingSourceObject: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
   m_PrefabInstance: {fileID: 8369560064251395177}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &8369560064251395180 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -3683,3 +3896,4 @@ SceneRoots:
   - {fileID: 619394802}
   - {fileID: 1970213127}
   - {fileID: 1813695990}
+  - {fileID: 1525077119}

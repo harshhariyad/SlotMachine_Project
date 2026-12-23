@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4896697786483617810}
   - component: {fileID: 3533805295651270823}
+  - component: {fileID: 4844059631777332103}
   m_Layer: 5
   m_Name: ReelPrefab
   m_TagString: Untagged
@@ -55,6 +56,22 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.RectMask2D
   m_Padding: {x: 0, y: 0, z: 0, w: 0}
   m_Softness: {x: 0, y: 0}
+--- !u!114 &4844059631777332103
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 611308051108422795}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Reel
+  slots: []
+  spacing: 105
+  spinSpeed: 1200
+  isSpinning: 0
 --- !u!1 &650786254019302954
 GameObject:
   m_ObjectHideFlags: 0
