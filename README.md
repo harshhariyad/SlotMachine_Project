@@ -9,6 +9,9 @@ A classic 3-reel 2D slot machine built in Unity (`6000.4.7f1`). Players can adju
 3. Start a local web server (browsers block opening `index.html` directly via `file://`):
    - Using Python: `python3 -m http.server 8000`
    - Then open `http://localhost:8000` in your browser.
+## Play Online (WebGL)
+Play directly in your browser:
+👉 **[Play Slot Machine](https://harshhariyad.github.io/SlotMachine_Project/Build/WebGL/)**
 
 ## Bonus Features
 - **2x Cherry Mini-Win:** Landing 2 Cherries refunds `1x` the current bet.
