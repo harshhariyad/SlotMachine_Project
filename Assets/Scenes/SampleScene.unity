@@ -154,7 +154,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 256, y: -411}
+  m_AnchoredPosition: {x: 226.99998, y: -350}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &20353030
@@ -201,13 +201,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: IncreaseBet
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -251,6 +251,50 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 20353028}
   m_CullTransparentMesh: 1
+--- !u!114 &95015267 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 810872663815887387, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &95986905 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4540127865192206779, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &202651883 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4540127865192206779, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &228241206 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4540127865192206779, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &248254811
 GameObject:
   m_ObjectHideFlags: 0
@@ -365,7 +409,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -6, y: -458}
+  m_AnchoredPosition: {x: -43, y: -397}
   m_SizeDelta: {x: 642.7, y: 179.68}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &269531701
@@ -543,6 +587,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 311122878}
   m_CullTransparentMesh: 1
+--- !u!114 &343052477 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5345277248934671355, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &397567188
 GameObject:
   m_ObjectHideFlags: 0
@@ -692,6 +747,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Reel3
       objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: slots.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[0]'
+      value: 
+      objectReference: {fileID: 948266678}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2019289974}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[2]'
+      value: 
+      objectReference: {fileID: 343052477}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[3]'
+      value: 
+      objectReference: {fileID: 1689914633}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[4]'
+      value: 
+      objectReference: {fileID: 95986905}
     - target: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -793,6 +872,17 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Reel
+--- !u!114 &518103444 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7957873110311726510, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &519420028
 GameObject:
   m_ObjectHideFlags: 0
@@ -1020,6 +1110,30 @@ PrefabInstance:
       propertyPath: m_Name
       value: Reel2
       objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: slots.Array.size
+      value: 5
+      objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[0]'
+      value: 
+      objectReference: {fileID: 95015267}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[1]'
+      value: 
+      objectReference: {fileID: 676820980}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[2]'
+      value: 
+      objectReference: {fileID: 940577106}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[3]'
+      value: 
+      objectReference: {fileID: 733176406}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[4]'
+      value: 
+      objectReference: {fileID: 202651883}
     - target: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -1194,6 +1308,39 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &634575785 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8430032687020005817, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &676820980 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8430032687020005817, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &733176406 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7957873110311726510, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &783863250
 GameObject:
   m_ObjectHideFlags: 0
@@ -1276,13 +1423,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: RefillCredits
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -1337,6 +1484,28 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1b8dda5e0cbc644e2ab5bf78afa60499, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Reel
+--- !u!114 &940577106 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5345277248934671355, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 614737910}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
+--- !u!114 &948266678 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 810872663815887387, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &964361039
 GameObject:
   m_ObjectHideFlags: 0
@@ -1470,7 +1639,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: '"Out of Credits!\nRefill 1000 Credits?"'
+  m_text: Out of Credits!\nRefill 1000 Credits?
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
@@ -1562,7 +1731,7 @@ GameObject:
   - component: {fileID: 1101270932}
   - component: {fileID: 1101270931}
   m_Layer: 5
-  m_Name: CabinetFrame
+  m_Name: CabinetBack
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1601,13 +1770,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
-  m_RaycastTarget: 1
+  m_RaycastTarget: 0
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -658179126415751910, guid: f406041800ff84a12a426e88dce2f9e7, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1782,13 +1951,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: Spin
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2027,13 +2196,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: ClosePaytable
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2113,8 +2282,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 419, y: -442}
-  m_SizeDelta: {x: 160, y: 30}
+  m_AnchoredPosition: {x: -47, y: -288}
+  m_SizeDelta: {x: 160, y: 39.9}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1391114730
 MonoBehaviour:
@@ -2160,13 +2329,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: Spin
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -2185,7 +2354,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_Color: {r: 0.7924528, g: 0.28034887, b: 0.31504342, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2250,6 +2419,17 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &1434995192 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5345277248934671355, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1475657591
 GameObject:
   m_ObjectHideFlags: 0
@@ -2316,8 +2496,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4281479730
-  m_fontColor: {r: 0.19607843, g: 0.19607843, b: 0.19607843, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2334,13 +2514,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 24
-  m_fontSizeBase: 24
+  m_fontSize: 37.1
+  m_fontSizeBase: 37.1
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 0
+  m_fontStyle: 1
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -2618,6 +2798,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1619141454}
   m_CullTransparentMesh: 1
+--- !u!114 &1689914633 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7957873110311726510, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &1699704845
 GameObject:
   m_ObjectHideFlags: 0
@@ -3077,13 +3268,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: OpenPaytable
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -3162,7 +3353,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 7, y: -412}
+  m_AnchoredPosition: {x: -22, y: -351}
   m_SizeDelta: {x: 160, y: 30}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1893686081
@@ -3209,13 +3400,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: DecreaseBet
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -3310,7 +3501,7 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 1920, y: 1800}
+  m_ReferenceResolution: {x: 1920, y: 1080}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 0.5
   m_PhysicalUnit: 3
@@ -3605,13 +3796,13 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 0}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: 
+      - m_Target: {fileID: 1525077118}
+        m_TargetAssemblyTypeName: SlotMachine, Assembly-CSharp
+        m_MethodName: CloseRefillPopup
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: 
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
           m_IntArgument: 0
           m_FloatArgument: 0
           m_StringArgument: 
@@ -3655,6 +3846,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2014082255}
   m_CullTransparentMesh: 1
+--- !u!114 &2019289974 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8430032687020005817, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 444012992}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1 &2036407015
 GameObject:
   m_ObjectHideFlags: 0
@@ -3771,6 +3973,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2067162588}
   m_CullTransparentMesh: 1
+--- !u!114 &2112430888 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 810872663815887387, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+  m_PrefabInstance: {fileID: 8369560064251395177}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
 --- !u!1001 &8369560064251395177
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3787,6 +4000,26 @@ PrefabInstance:
       propertyPath: slots.Array.size
       value: 5
       objectReference: {fileID: 0}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2112430888}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[1]'
+      value: 
+      objectReference: {fileID: 634575785}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[2]'
+      value: 
+      objectReference: {fileID: 1434995192}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[3]'
+      value: 
+      objectReference: {fileID: 518103444}
+    - target: {fileID: 4844059631777332103, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
+      propertyPath: 'slots.Array.data[4]'
+      value: 
+      objectReference: {fileID: 228241206}
     - target: {fileID: 4896697786483617810, guid: 0b06bcee7e28e482196d8840bc96ce39, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5

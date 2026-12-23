@@ -18,19 +18,22 @@ public class Reel : MonoBehaviour
         {
             slots[i].sprite = allSprites[i % allSprites.Length];//initially setting all slots to same image at allSprites[0]
         }
+        UpdatePosition(0f);
     }
 
     public void Spin(Sprite targetSprite, float duration, Sprite[] allSprites)
     {
-        StartCoroutine(SpinCoRoutine(targetSprite, duration, allSprites));
+        StartCoroutine(SpinRoutine(targetSprite, duration, allSprites));
     }
 
-    IEnumerator SpinCoRoutine(Sprite targetSprite, float duration, Sprite[] allSprites)
+    IEnumerator SpinRoutine(Sprite targetSprite, float duration, Sprite[] allSprites)
     {
         isSpinning = true;
-        float timer = 0;
-        float offset = 0;
-        while(timer > duration)
+        float timer = 0f;
+        float offset = 0f;
+
+        //Spin Fast for Given Duration
+        while(timer < duration)
         {
             timer += Time.deltaTime;
             offset += spinSpeed * Time.deltaTime;
@@ -44,6 +47,8 @@ public class Reel : MonoBehaviour
             UpdatePosition(offset);
             yield return null;
         }
+
+        //Finish the current symbol step cleanly
         while(offset < spacing)
         {
             offset += spinSpeed * Time.deltaTime;
@@ -55,7 +60,7 @@ public class Reel : MonoBehaviour
         for(int step = 0; step < 2; step++)
         {
             offset = 0;
-            float currentSpeed = (step == 1) ? spinSpeed * 0.04f : spacing;
+            float currentSpeed = (step == 1) ? spinSpeed * 0.4f : spinSpeed;
 
             while(offset < spacing)
             {
@@ -65,7 +70,8 @@ public class Reel : MonoBehaviour
             }
             ShiftDown(allSprites[Random.Range(0, allSprites.Length)]);
         }
-        UpdatePosition(0);
+        
+        UpdatePosition(0f);
         isSpinning = false;
     }
     void ShiftDown(Sprite newTopSprite)
@@ -81,7 +87,7 @@ public class Reel : MonoBehaviour
         for(int i = 0; i < slots.Length; i++)
         {
             float yPos = (2 - i) * spacing - offset;
-            slots[i].rectTransform.anchoredPosition = new Vector2(0, yPos);
+            slots[i].rectTransform.anchoredPosition = new Vector2(0f, yPos);
         }
         
     }
